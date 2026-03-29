@@ -1,0 +1,13 @@
+{
+    "email": "your-agent@gmail.com",
+    "app_password": "xxxx xxxx xxxx xxxx",
+    "imap_server": "imap.gmail.com",
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "poll_interval_seconds": 120,
+    "session_timeout_hours": 2,
+    "ntfy_topic": "",
+    "whitelist": [
+        "trusted-sender@gmail.com"
+    ]
+}

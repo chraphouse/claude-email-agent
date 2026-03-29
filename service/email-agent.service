@@ -1,0 +1,17 @@
+[Unit]
+Description=Claude Email Agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 INSTALL_DIR/orchestrator.py
+WorkingDirectory=INSTALL_DIR
+User=INSTALL_USER
+Restart=always
+RestartSec=30
+Environment=HOME=INSTALL_HOME
+Environment=PATH=/usr/local/bin:/usr/bin:INSTALL_HOME/.local/bin
+
+[Install]
+WantedBy=multi-user.target
